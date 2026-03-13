@@ -16,15 +16,15 @@ while playing:
     print(f"Elise choice: {elise}")
 
     if player_input == "rock" and elise == "scissors":
-        print("You escape 😑!")
+        print("You win!")
     elif player_input == "paper" and elise == "rock":
-        print("You escape 😑!")
+        print("You win!")
     elif player_input == "scissors" and elise == "paper":
-        print("You escape 😑!")
+        print("You win!")
     elif player_input == elise:
         print("TIE!!!!")    
     else:
-        print("You lose, you be yam 😌!") 
+        print("You lose!") 
 
     playing = False
 
@@ -32,9 +32,10 @@ while playing:
     again = input("Do you want to play again? (Y/N): ")
 
     if again == "N":
-        print("Get out 😒!")
+        print("Bye!")
     else:
-        print("Sharp!")
+        print("Nice!")
 
     playing = True       
+
     
